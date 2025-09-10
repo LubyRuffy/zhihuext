@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0084ff"/>
+      <stop offset="100%" stop-color="#4da3ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="url(#g)"/>
+  <g fill="#fff">
+    <circle cx="40" cy="52" r="10"/>
+    <circle cx="88" cy="52" r="10"/>
+    <path d="M32 88c8-10 20-16 32-16s24 6 32 16" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <text x="64" y="28" text-anchor="middle" font-size="18" font-family="Arial" fill="#e6f2ff">Z</text>
+  </g>
+</svg>

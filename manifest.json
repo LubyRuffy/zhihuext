@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Zhihu People Answers Exporter",
+  "version": "1.0.0",
+  "description": "当访问 https://www.zhihu.com/people/{uid} 时启用按钮，点击后抓取该用户的全部回答并保存为 JSON。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "导出该用户回答",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "tabs",
+    "scripting",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.zhihu.com/*",
+    "https://www.zhihu.com/api/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.zhihu.com/people/*",
+        "https://www.zhihu.com/people/*/answers*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
